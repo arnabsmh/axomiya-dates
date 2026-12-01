@@ -1,0 +1,65 @@
+{
+  "name": "axomiya-dates",
+  "version": "0.1.0",
+  "description": "অসমীয়া দিন-বাৰ আৰু তাৰিখ — Zero-dependency Assamese date formatter, numeral converter, relative time, and traditional Assamese calendar (Bhaskarabda & Shaka) library & CLI.",
+  "keywords": [
+    "assamese",
+    "axomiya",
+    "asomiya",
+    "অসমীয়া",
+    "dates",
+    "calendar",
+    "bhaskarabda",
+    "timeago",
+    "i18n",
+    "assam",
+    "typescript"
+  ],
+  "author": "Arnab Sharmah <https://github.com/arnabsmh>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arnabsmh/axomiya-dates.git"
+  },
+  "homepage": "https://github.com/arnabsmh/axomiya-dates#readme",
+  "bugs": {
+    "url": "https://github.com/arnabsmh/axomiya-dates/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "bin": {
+    "axomiya-dates": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README.as.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "npm run typecheck && npm test && npm run build",
+    "prepublishOnly": "npm run check"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.5.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.2.0"
+  }
+}
