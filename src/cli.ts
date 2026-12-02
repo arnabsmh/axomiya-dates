@@ -1,6 +1,6 @@
 import { formatDate, toAssameseCalendar } from './index.js';
 
-const VERSION = '0.1.0';
+const VERSION = '0.1.1';
 
 function printHelp(): void {
   console.log(`axomiya-dates v${VERSION} — অসমীয়া দিন-বাৰ আৰু তাৰিখ
